@@ -1,0 +1,276 @@
+Python 3.14.0 (tags/v3.14.0:ebf955d, Oct  7 2025, 10:15:03) [MSC v.1944 64 bit (AMD64)] on win32
+Type "help", "copyright", "credits" or "license" for more information.
+>>> a = 23
+... b = 12
+... #print("age is :",a)
+... print(f"My age is {a} years")
+... print(f"Calculate {a+b}")
+... print(f"This sis floating value {a: .2f}")
+...
+... #capitalize : This capitalize the first letter of the string
+...
+... txt = "world"
+...
+... a="abCdeee"
+... #x  = txt.capitalize()
+...
+... #center : This will center the string with the given width
+... x = txt.center(30)
+...
+... #count : this will count the number of occurances of a substring in the string
+... x = a.count("e")
+...
+... y=a.islower()
+... print(x)
+...
+My age is 23 years
+Calculate 35
+This sis floating value  23.00
+3
+>>>
+>>> a=23
+>>> b=12
+>>> #print("age is :",a)
+>>> print(f"My age is {a} years")
+My age is 23 years
+>>> print(f"Calculate {a+b}")
+Calculate 35
+>>> print(f"This sis floating value {a: .2f}")
+This sis floating value  23.00
+>>> #capitalize : This capitalize the first letter of the string
+>>> txt = "world"
+>>>
+>>> a="abCdee"
+>>> #x = txt.capitalize()
+>>>
+>>> #center : This will center the number of occurances of a substring in the string
+>>> x = a.count("e")
+>>> y=a.islower()
+>>>
+>>> print(x)
+2
+>>>
+
+
+
+
+
+
+
+Python 3.14.0 (tags/v3.14.0:ebf955d, Oct  7 2025, 10:15:03) [MSC v.1944 64 bit (AMD64)] on win32
+Type "help", "copyright", "credits" or "license" for more information.
+>>> a = 23
+... b = 12
+... #print("age is :",a)
+... print(f"My age is {a} years")
+... print(f"Calculate {a+b}")
+... print(f"This sis floating value {a: .2f}")
+...
+... #capitalize : This capitalize the first letter of the string
+...
+... txt = "world"
+...
+... a="abCdeee"
+... #x  = txt.capitalize()
+...
+... #center : This will center the string with the given width
+... x = txt.center(30)
+...
+... #count : this will count the number of occurances of a substring in the string
+... x = a.count("e")
+...
+... y=a.islower()
+... print(x)
+...
+My age is 23 years
+Calculate 35
+This sis floating value  23.00
+3
+>>>
+>>> a=23
+>>> b=12
+>>> #print("age is :",a)
+>>> print(f"My age is {a} years")
+My age is 23 years
+>>> print(f"Calculate {a+b}")
+Calculate 35
+>>> print(f"This sis floating value {a: .2f}")
+This sis floating value  23.00
+>>> #capitalize : This capitalize the first letter of the string
+>>> txt = "world"
+>>>
+>>> a="abCdee"
+>>> #x = txt.capitalize()
+>>>
+>>> #center : This will center the number of occurances of a substring in the string
+>>> x = a.count("e")
+>>> y=a.islower()
+>>>
+>>> print(x)
+2
+>>> #Arithmetic Operators
+>>> # +, -, *, /, %, //, **
+>>>
+>>> x=2
+>>> y=4
+>>> print(x+y)
+6
+>>> print(x-y)
+-2
+>>> print(x*y)
+8
+>>> print(x/y)
+0.5
+>>> print(x%y)
+2
+>>> print(x//y)
+0
+>>> print(x**y)
+16
+>>> x=4
+>>> y=2
+>>> print(x/y)
+2.0
+>>> print(x//y)
+2
+>>> #Assignment Operator
+>>> #Assignment Operator : used to assign values to variables
+>>> # =, +=, -=, *=, /=, %=, //=, **=
+>>>
+>>> a=12
+>>> a+=5
+>>> print(a)
+17
+>>> print(a-=)
+  File "<python-input-42>", line 1
+    print(a-=)
+           ^^
+SyntaxError: invalid syntax
+>>> a=12
+>>> a-=5
+>>> print(a)
+7
+>>> a=12
+>>> a*=4
+>>> print(a)
+48
+>>> a=20
+>>> a/=2
+>>> print(a)
+10.0
+>>> a%=2
+>>> print(a)
+0.0
+>>> a=40
+>>> a%=10
+>>> print(a)
+0
+>>> a//=10
+>>> print(a)
+0
+>>> a=40
+>>> a//=10
+>>> print(a)
+4
+>>> a=12
+>>> a**=3
+>>> print(a)
+1728
+>>> #Comparison Operators : used to compare two values
+>>> #==, !=, >, <, >=, <=
+>>>
+>>> print(12 == 13)
+False
+>>> print(14 != 12)
+True
+>>> print(14>10)
+True
+>>> print(10<10)
+False
+>>> print(166 >= 165)
+True
+>>> print(199<= 199)
+True
+>>> x = 109
+>>> print(100<x>200)
+False
+>>> print(100<x>9)
+True
+>>>
+>>> #Logical Operators : used to combine conditional statements
+>>> # and, or, not
+>>>
+>>> x = 21
+>>> y = 20
+>>> print(21>20 and 20<21)
+True
+>>> print(21>20 or 20>21)
+True
+>>> print(21>20 not 20>21)
+  File "<python-input-85>", line 1
+    print(21>20 not 20>21)
+          ^^^^^^^^^^^^^^^
+SyntaxError: invalid syntax. Perhaps you forgot a comma?
+>>> print(not(21>20 or 20>21))
+False
+>>> print(not(21>20 or 20<21))
+False
+>>> massofelectron=float(9.1)
+>>> print("mass of electron",*10^-31)
+Traceback (most recent call last):
+  File "<python-input-89>", line 1, in <module>
+    print("mass of electron",*10^-31)
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: Value after * must be an iterable, not int
+>>>
+>>> #Bitwise Operator :
+>>> # used to compare binary numbers
+>>> # &, |, ^, ~, <<, >>
+>>>
+>>> x=6
+>>>
+>>> x=6 # 0 1 1 0
+>>> y=3 # 0 0 1 1
+>>> print(x&y)# 0 0 1 0 = 2
+2
+>>> print(x|y)
+7
+>>> # 0 1 1 1 = 7
+>>> print(x^y)
+5
+>>> print(x~y)
+  File "<python-input-103>", line 1
+    print(x~y)
+          ^^^
+SyntaxError: invalid syntax. Perhaps you forgot a comma?
+>>> print(~x)
+-7
+>>> print(~y)
+-4
+>>> print(x<<2)
+24
+>>> print(x>>2)
+1
+>>> # Conditional statements
+>>> a = 12
+>>> b = 23
+>>>  if a>b:
+  File "<python-input-111>", line 1
+    if a>b:
+IndentationError: unexpected indent
+>>> if a>b
+  File "<python-input-112>", line 1
+    if a>b
+          ^
+SyntaxError: expected ':'
+>>> if (a>b)
+  File "<python-input-113>", line 1
+    if (a>b)
+            ^
+SyntaxError: expected ':'
+>>> if (a>b:
+  File "<python-input-114>", line 1
+    if (a>b:
+           ^
+SyntaxError: invalid syntax
+>>> if (a>b):
